@@ -1,0 +1,494 @@
+/* --- Global Styles --- */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #2d2d2d;
+    overflow-x: hidden;
+}
+
+/* Custom style para sa logo font */
+.logo-text {
+    /* Fraunces ay isang magandang halimbawa ng soft-serif */
+    font-family: 'Fraunces', serif; 
+    
+    /* Para magmukhang 'soft', huwag gawing sobrang talim ang font-weight */
+    font-weight: 600; 
+    
+    /* Optional: Dagdagan natin ng konting text-shadow para lumitaw sa background */
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+/* Kung gusto mo ng mas bilugan o 'soft' na dating (Lower case with Capital first letter) */
+/* .logo-text {
+    text-transform: capitalize !important; 
+    letter-spacing: 0.5px;
+} */
+
+/* Hero Section with Parallax Effect */
+.hero-home {
+    height: 100vh;
+    min-height: 700px;
+    /* Nilagyan ng gradient para mas madaling mabasa ang text sa ibabaw ng image */
+    background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), 
+                url('pics/bg.png'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; 
+}
+
+/* Typography for Hero */
+.hero-title {
+    font-size: clamp(4rem, 10vw, 8.5rem); 
+    letter-spacing: 0.15em;
+    margin-bottom: -15px;
+    text-shadow: 2px 4px 10px rgba(0,0,0,0.3);
+}
+
+.hero-subtitle {
+    font-family: 'Playfair Display', serif; 
+    font-style: italic;
+    font-size: clamp(2rem, 5vw, 3.8rem);
+    font-weight: 400;
+}
+
+.hero-description {
+    font-size: 1.15rem;
+    max-width: 550px;
+    opacity: 0.9;
+    letter-spacing: 0.5px;
+}
+
+/* --- Buttons & UI --- */
+.btn-yellow, .btn-warning {
+    background-color: #f2b74e !important;
+    border: none;
+    color: #fff !important;
+    transition: 0.3s ease;
+}
+
+.btn-yellow:hover, .btn-warning:hover {
+    background-color: #e0a53d !important;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(242, 183, 78, 0.4);
+}
+
+.tracking-wider { letter-spacing: 2px; }
+
+/* Para sa cart icon hover */
+.cart-btn img {
+    transition: transform 0.2s;
+}
+
+.cart-btn:hover img {
+    transform: scale(1.1);
+}
+
+/* --- About Section --- */
+.about-section {
+    background-color: #fdf8ed; 
+}
+
+.serif-font {
+    font-family: 'Playfair Display', serif;
+    line-height: 1.3;
+}
+
+.tracking-widest { letter-spacing: 2px; }
+
+/* UI Elements: Dots and Lines */
+.dot {
+    width: 6px; height: 6px;
+    background-color: #000;
+    border-radius: 50%;
+}
+
+.green-dot {
+    display: inline-block;
+    width: 12px; height: 12px;
+    background-color: #2ecc71;
+    border-radius: 50%;
+}
+
+.line {
+    width: 30px; height: 1px;
+    background-color: #000;
+    display: inline-block;
+}
+
+/* Rounded image styling gaya sa layout */
+.rounded-custom {
+    border-radius: 30px !important;
+}
+
+.about-img-wrapper {
+    border-radius: 30px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.about-img-wrapper:hover {
+    transform: scale(1.02);
+}
+
+/* --- Product/Menu Section --- */
+.product-card {
+    border-radius: 30px !important;
+    transition: all 0.3s ease;
+    background-color: #fff;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08) !important;
+}
+
+.product-card .img-container {
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-color: #f8f8f8;
+    border-radius: 20px;
+}
+
+.product-card .img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.btn-teal {
+    background-color: #0d9488 !important;
+    color: white !important;
+    border: none;
+    font-weight: 500;
+}
+
+.btn-teal:hover {
+    background-color: #0f766e !important;
+}
+
+/* Circular Slider Buttons */
+.slider-btns button {
+    width: 45px; height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    font-size: 1.2rem;
+}
+
+/* --- Chef & Reservation Section --- */
+.main-chef-img {
+    max-width: 85%;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.service-icon {
+    width: 40px; height: 40px;
+    background: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    border: 1px dashed #ddd;
+}
+
+.res-box {
+    background-color: #fffdfa;
+    min-height: 400px;
+}
+
+/* Decorative background circle behind food */
+.res-bg-decoration {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 350px; height: 350px;
+    background: repeating-conic-gradient(from 0deg, #f8e9e2 0deg 30deg, #ffffff 30deg 60deg);
+    border-radius: 50%;
+    z-index: 0;
+}
+
+.main-pot-img {
+    filter: drop-shadow(0 20px 30px rgba(0,0,0,0.15));
+    position: relative;
+    z-index: 1;
+}
+
+/* --- Review Cards --- */
+.review-card {
+    background-color: #fdf8f0 !important;
+    border-radius: 25px !important;
+    transition: transform 0.3s ease;
+}
+
+/* --- Contact Form Styles --- */
+.contact-card {
+    border-radius: 30px;
+    padding: 4rem !important;
+}
+
+.custom-input {
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 12px 15px;
+    transition: all 0.3s ease;
+}
+
+.custom-input:focus {
+    border-color: #f2b74e;
+    box-shadow: 0 0 0 0.25rem rgba(242, 183, 78, 0.1);
+    outline: none;
+}
+
+textarea.custom-input {
+    resize: none; 
+}
+
+/* --- Footer Custom Design --- */
+.main-footer {
+    background-color: #0b111e; /* Dark navy background gaya sa image */
+    color: #ffffff;
+}
+
+.footer-logo-img {
+    width: 35px;
+    height: auto;
+}
+
+.brand-header .slogan {
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+.footer-divider {
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.footer-heading {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+/* Link Styles */
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: #94a3b8; /* Muted slate color */
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #f2b74e; /* Mag-ye-yellow pag hinover */
+    padding-left: 5px;
+}
+
+/* Newsletter Input Design */
+.newsletter-footer-form .newsletter-input {
+    background-color: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50px; /* Rounded pill style */
+    padding: 10px 20px;
+    color: white;
+    font-size: 0.9rem;
+}
+
+.newsletter-footer-form .newsletter-input::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+/* Yellow Button sa loob ng input */
+.btn-yellow-footer {
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    bottom: 5px;
+    background-color: #f2b74e;
+    border: none;
+    border-radius: 50px;
+    width: 45px;
+    transition: 0.3s ease;
+}
+
+.btn-yellow-footer:hover {
+    background-color: #e0a53d;
+    transform: scale(1.05);
+}
+
+.footer-bottom p {
+    font-size: 0.8rem;
+    opacity: 0.6;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+    .brand-header {
+        flex-direction: column;
+        align-items: flex-start !important;
+    }
+    .brand-header .slogan {
+        margin-top: 15px;
+    }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .res-bg-decoration { width: 250px; height: 250px; }
+    .contact-card { padding: 2rem !important; }
+    .hero-title { font-size: 3.5rem; }
+}
+
+/*for modal*/
+
+/* Custom Modal Design for Bites Garlic Spread */
+#cartModal .modal-content {
+    background-color: #fffdf7; /* Creamy white background */
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+#cartModal .modal-header {
+    border-bottom: 2px solid #f1e5d1;
+    background-color: #fdf5e6; /* Butter yellow tint */
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+#cartModal .modal-title {
+    color: #5d4037; /* Deep brown para sa text */
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+}
+
+#cartModal .list-group-item {
+    background-color: transparent;
+    border-bottom: 1px solid #f1e5d1;
+    padding: 15px 20px;
+    color: #4e342e;
+    font-weight: 500;
+}
+
+#cartModal .modal-footer {
+    border-top: none;
+    padding: 20px;
+}
+
+/* Button Styling */
+#cartModal .btn-primary {
+    background-color: #ffc107; /* Butter/Gold color */
+    border: none;
+    color: #333;
+    font-weight: bold;
+    padding: 10px 25px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+#cartModal .btn-primary:hover {
+    background-color: #e0a800;
+    transform: translateY(-2px);
+}
+
+#cartModal .btn-secondary {
+    background: transparent;
+    color: #8d6e63;
+    border: 1px solid #d7ccc8;
+    border-radius: 30px;
+}
+
+/* Badge styling */
+#cartModal .badge {
+    background-color: #8d6e63 !important; /* Brownish garlic-skin color */
+    padding: 8px 12px;
+}
+
+/* Quantity Buttons Styling */
+.qty-btn {
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 1.5px solid #d7ccc8;
+    background-color: #fff;
+    color: #5d4037;
+    font-weight: bold;
+    font-size: 16px;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.qty-btn:hover {
+    background-color: #ffc107; /* Butter Gold */
+    border-color: #ffc107;
+    color: #333;
+    transform: scale(1.1);
+}
+
+.qty-btn:active {
+    transform: scale(0.9);
+}
+
+.qty-value {
+    font-size: 14px;
+    font-weight: 700;
+    color: #5d4037;
+    min-width: 20px;
+    text-align: center;
+}
+
+/* Remove Button Style */
+.remove-item-btn {
+    color: #d32f2f;
+    font-size: 20px;
+    transition: 0.3s;
+    background: none;
+    border: none;
+    line-height: 1;
+}
+
+.remove-item-btn:hover {
+    color: #ff0000;
+    transform: rotate(90deg);
+}
+
+/*icon*/
+/* Container for the icon */
+.service-icon {
+    width: 45px;           /* Ang laki ng bilog */
+    height: 45px;
+    background-color: #fff9eb; /* Light butter color background */
+    border-radius: 50%;    /* Makes it a perfect circle */
+    display: flex;         /* Centers the image inside */
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;        /* Prevents the circle from squeezing */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05); /* Soft shadow for premium look */
+    border: 1px solid #f1e5d1;
+}
+
+/* The actual image inside the circle */
+.service-icon img {
+    width: 22px;           /* Controls the icon size inside the circle */
+    height: 22px;
+    object-fit: contain;   /* Keeps the icon proportion correct */
+}
+
+/*back to top button*/
+#backToTop {
+    transition: opacity 0.3s ease;
+    opacity: 0; /* Hidden by default */
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+    border: none;
+}

@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bites | Premium Garlic Spread</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <section class="hero-home d-flex flex-column position-relative">
+        <header class="py-3 w-100 position-absolute top-0 start-0 z-3">
+            <nav class="container d-flex justify-content-between align-items-center">
+                <div class="logo d-flex align-items-center">
+                    <img src="pics/logo.png" alt="Logo" style="width: 40px; height: auto; margin-right: 10px;">
+                    <span class="logo-text fw-bold fs-4 text-white text-uppercase tracking-wider">Jo-Whey</span>
+                </div>
+
+                <ul class="nav nav-links d-none d-lg-flex">
+                    <li class="nav-item"><a class="nav-link text-white px-3" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link text-white px-3" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link text-white px-3" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link text-white px-3" href="#reviews">Reviews</a></li>
+                    <li class="nav-item"><a class="nav-link text-white px-3" href="#contact">Contact</a></li>
+                </ul>
+
+                <div class="nav-btns d-flex align-items-center">
+                    <button class="cart-btn me-3 border-0 bg-transparent">
+                        <img src="pics/shopping-cart.png" alt="Cart" style="width: 22px; filter: brightness(0) invert(1);">
+                    </button>
+                    <button 
+                        class="btn btn-yellow px-4 py-2 fw-bold rounded-pill" 
+                        onclick="document.getElementById('menu').scrollIntoView({ behavior: 'smooth' })">
+                        Buy Now
+                    </button>
+                </div>
+            </nav>
+        </header>
+
+        <div class="container flex-grow-1 d-flex flex-column align-items-center justify-content-center text-center text-white mt-5">
+            <h1 class="hero-title fw-bold text-uppercase">Spread</h1>
+            <h2 class="hero-subtitle italic">the Art of Butter</h2>
+            <p class="hero-description mt-3">Discover the perfect techniques and recipes for butter lovers</p>
+            <button class="btn btn-light rounded-pill px-5 py-3 fw-bold mt-4 text-dark shadow-lg" onclick="document.getElementById('services').scrollIntoView({ behavior: 'smooth' })">
+                Our Services
+            </button>
+        </div>
+    </section>
+
+    <section id="about" class="about-section py-5">
+        <div class="container py-5">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7 text-content">
+                    <div class="d-flex align-items-center mb-3">
+                        <span class="dot me-2"></span>
+                        <h6 class="text-uppercase fw-bold mb-0 tracking-widest small">Our Story</h6>
+                    </div>
+                    <h2 class="display-5 fw-normal serif-font mb-4">
+                        "Butter is not just a spread, it's a culinary tradition that brings warmth to every table"
+                    </h2>
+                    <div class="author-info d-flex align-items-center mb-5">
+                        <span class="line me-2"></span>
+                        <p class="mb-0 fw-bold">Master Buttersmith <span class="green-dot ms-1"></span></p>
+                    </div>
+                    <div class="description text-muted">
+                        <p class="mb-4">
+                            For generations, the art of spreading butter has been passed down through families, creating moments 
+                            of comfort and connection. At Spread Butter, we celebrate this timeless tradition while exploring 
+                            innovating techniques and flavor combinations.
+                        </p>
+                        <p>
+                            Our mission is to elevate your butter experience, whether you're preparing a simple breakfast toast or 
+                            crafting gourmet compound butters for special occasions.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="about-img-wrapper shadow-lg">
+                        <img src="pics/bread.png" alt="Butter on Toast" class="img-fluid rounded-custom">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="dishes container py-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="fw-bold">Handcrafted Spreads For Every Moment</h2>
+            <div class="slider-btns d-flex gap-2">
+                <button class="btn btn-outline-warning rounded-circle shadow-sm prev-btn">←</button>
+                <button class="btn btn-warning rounded-circle shadow-sm text-white next-btn">→</button>
+            </div>
+        </div>
+
+        <div class="row g-4 overflow-hidden flex-nowrap pb-3" id="product-list">
+            <div class="col-lg-4 col-md-6 flex-shrink-0">
+                <div class="card product-card border-0 shadow-sm h-100 p-3">
+                    <div class="img-container mb-3">
+                        <img src="pics/garlicjar.png" class="img-fluid rounded-4" alt="Classic Hazelnut">
+                    </div>
+                    <div class="card-body p-0 text-start">
+                        <span class="badge badge-custom bg-warning-subtle text-warning mb-2">Bestseller</span>
+                        <h4 class="card-title fw-bold">Garlic Butter</h4>
+                        <p class="card-text text-muted small">Nothing beats the smell of fresh garlic and real butter. Our homemade spread is packed with bold flavors and fresh herbs, making it the ultimate partner for your warm pandesal or toasted baguette. Lasang artisan, ginawa nang may pagmamahal.</p>
+                        <div class="d-flex justify-content-between align-items-center mt-4">
+                            <span class="fw-bold fs-4">$12.99</span>
+                            <button class="btn btn-teal rounded-pill px-4 btn-add">Add To Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 flex-shrink-0">
+                <div class="card product-card border-0 shadow-sm h-100 p-3">
+                    <div class="img-container mb-3">
+                        <img src="pics/peanutjar.png" class="img-fluid rounded-4" alt="Berry Bliss">
+                    </div>
+                    <div class="card-body p-0 text-start">
+                        <span class="badge badge-custom bg-danger-subtle text-danger mb-2">New</span>
+                        <h4 class="card-title fw-bold">Peanut Butter</h4>
+                        <p class="card-text text-muted small">Crafted with high-grade roasted peanuts and a touch of sea salt, our Peanut Spread is as honest as it gets. Packed with plant-based protein and wholesome goodness, it’s the ultimate energy boost for your morning toast or post-workout snack.</p>
+                        <div class="d-flex justify-content-between align-items-center mt-4">
+                            <span class="fw-bold fs-4">$13.99</span>
+                            <button class="btn btn-teal rounded-pill px-4 btn-add">Add To Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+    </section>
+
+    <section id="services" class="about container py-5">
+        <div class="row align-items-center">
+            <div class="col-md-6 text-center position-relative">
+                <div class="about-img-wrapper">
+                    <img src="pics/garlic-bread.png" alt="Chef" class="img-fluid rounded-circle main-chef-img">
+                </div>
+            </div>
+            <div class="col-md-6 about-text">
+                <h2 class="display-5 fw-bold mb-4">We Are More Than <br> Multiple Service</h2>
+                <p class="text-muted mb-4">
+                    We are an artisanal creamery dedicated to crafting premium, small-batch butter spreads. Our mission is to elevate your daily meals with rich, savory flavors and high-quality ingredients that turn every bite into a gourmet experience.
+                </p>
+                            <div class="row g-3 mb-4">
+                    <div class="col-6 d-flex align-items-center gap-2">
+                        <div class="service-icon">
+                            <img src="icons/snowflake.png" alt="Chilled">
+                        </div>
+                        <span class="fw-bold small">Freshly Chilled</span>
+                    </div>
+                    <div class="col-6 d-flex align-items-center gap-2">
+                        <div class="service-icon">
+                            <img src="icons/delivery.png" alt="Delivery">
+                        </div>
+                        <span class="fw-bold small">Express Delivery</span>
+                    </div>
+                    <div class="col-6 d-flex align-items-center gap-2">
+                        <div class="service-icon">
+                            <img src="icons/growth.png" alt="Natural">
+                        </div>
+                        <span class="fw-bold small">100% Natural</span>
+                    </div>
+                    <div class="col-6 d-flex align-items-center gap-2">
+                        <div class="service-icon">
+                            <img src="icons/atm-card.png" alt="Payment">
+                        </div>
+                        <span class="fw-bold small">Secure Payment</span>
+                    </div>
+                </div>
+                                <button class="btn btn-warning rounded-pill px-5 py-2 fw-bold text-dark shadow-sm"
+                                onclick="document.getElementById('about').scrollIntoView({ behavior: 'smooth' })">About Us</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="reservation container py-5">
+        <div class="res-box p-5 rounded-5 position-relative overflow-hidden">
+            <div class="row align-items-center">
+                <div class="col-md-7 res-text z-1">
+                    <h2 class="display-5 fw-bold mb-4">
+                        Do You Have Any <br> Plan Today? Buy Our<br> Products Now
+                    </h2>
+                    <p class="text-muted mb-4 pe-md-5">
+                        Small batches. Big flavors. Spread the joy with Jo-Whey—handcrafted premium spreads 
+                    designed to turn every meal into a gourmet tradition.
+                    </p>
+                    <button class="btn btn-warning rounded-pill px-5 py-3 fw-bold shadow-sm" onclick="document.getElementById('contact').scrollIntoView({ behavior: 'smooth' })">
+                        Contact Us
+                    </button>
+                </div>
+                <div class="col-md-5 res-img position-relative text-center">
+                    <div class="res-bg-decoration"></div>
+                    <img src="pics/bread2.png" alt="Dinner Pot" class="img-fluid position-relative z-1 main-pot-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="reviews container py-5">
+        <div class="d-flex justify-content-between align-items-center mb-5">
+            <h2 class="fw-bold display-6">What Our Customer Says?</h2>
+            <div class="slider-btns d-flex gap-2">
+                <button class="btn btn-outline-warning rounded-circle shadow-sm prev-review">←</button>
+                <button class="btn btn-warning rounded-circle shadow-sm text-white next-review">→</button>
+            </div>
+        </div>
+        <div class="row g-4 overflow-hidden flex-nowrap" id="review-list">
+            <div class="col-md-4 flex-shrink-0">
+                <div class="card review-card border-0 p-4 h-100">
+                    <p class="text-muted mb-4 fst-italic">
+                        "This place is great! Atmosphere is chill and cool but the staff is also really friendly."
+                    </p>
+                    <div class="user d-flex align-items-center gap-3">
+                        <img src="user1.png" alt="User" class="rounded-circle shadow-sm" style="width: 50px; height: 50px; object-fit: cover;">
+                        <span class="fw-bold text-dark">Savannah Nguyen</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 flex-shrink-0">
+                <div class="card review-card border-0 p-4 h-100">
+                    <p class="text-muted mb-4 fst-italic">
+                        "This place is great! Atmosphere is chill and cool but the staff is also really friendly."
+                    </p>
+                    <div class="user d-flex align-items-center gap-3">
+                        <img src="user1.png" alt="User" class="rounded-circle shadow-sm" style="width: 50px; height: 50px; object-fit: cover;">
+                        <span class="fw-bold text-dark">Savannah Nguyen</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 flex-shrink-0">
+                <div class="card review-card border-0 p-4 h-100">
+                    <p class="text-muted mb-4 fst-italic">
+                        "This place is great! Atmosphere is chill and cool but the staff is also really friendly."
+                    </p>
+                    <div class="user d-flex align-items-center gap-3">
+                        <img src="user1.png" alt="User" class="rounded-circle shadow-sm" style="width: 50px; height: 50px; object-fit: cover;">
+                        <span class="fw-bold text-dark">Savannah Nguyen</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 flex-shrink-0">
+                <div class="card review-card border-0 p-4 h-100">
+                    <p class="text-muted mb-4 fst-italic">
+                        "This place is great! Atmosphere is chill and cool but the staff is also really friendly."
+                    </p>
+                    <div class="user d-flex align-items-center gap-3">
+                        <img src="user1.png" alt="User" class="rounded-circle shadow-sm" style="width: 50px; height: 50px; object-fit: cover;">
+                        <span class="fw-bold text-dark">Savannah Nguyen</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 flex-shrink-0">
+                <div class="card review-card border-0 p-4 h-100">
+                    <p class="text-muted mb-4 fst-italic">
+                        "This place is great! Atmosphere is chill and cool but the staff is also really friendly."
+                    </p>
+                    <div class="user d-flex align-items-center gap-3">
+                        <img src="user1.png" alt="User" class="rounded-circle shadow-sm" style="width: 50px; height: 50px; object-fit: cover;">
+                        <span class="fw-bold text-dark">Savannah Nguyen</span>
+                    </div>
+                </div>
+            </div>
+            </div>
+    </section>
+
+    <section id="contact" class="contact-section py-5">
+        <div class="container text-center mb-5">
+            <h2 class="serif-font display-4 mb-3">Join Our Butter Community</h2>
+            <p class="text-muted mb-4">Subscribe for weekly recipes, tips, and exclusive tutorials</p>
+            <button class="btn btn-yellow rounded-pill px-5 py-2 fw-bold shadow">Subscribe Now</button>
+        </div>
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="contact-card bg-white p-5 shadow-sm border-0">
+                        <h3 class="serif-font text-center mb-5">Get in Touch</h3>
+                        <form action="#" method="POST">
+                            <div class="row g-3">
+                                <div class="col-md-6 text-start">
+                                    <label class="form-label fw-bold small">Name</label>
+                                    <input type="text" class="form-control custom-input" placeholder="Your name">
+                                </div>
+                                <div class="col-md-6 text-start">
+                                    <label class="form-label fw-bold small">Email</label>
+                                    <input type="email" class="form-control custom-input" placeholder="your@email.com">
+                                </div>
+                                <div class="col-12 text-start mt-4">
+                                    <label class="form-label fw-bold small">Subject</label>
+                                    <input type="text" class="form-control custom-input" placeholder="What's this about?">
+                                </div>
+                                <div class="col-12 text-start mt-4">
+                                    <label class="form-label fw-bold small">Message</label>
+                                    <textarea id="messageArea" class="form-control custom-input" rows="5" placeholder="Tell us what you're thinking..."></textarea>
+                                    <div id="charCounter" class="text-muted small mt-1">0/500 characters</div>
+                                </div>
+                                <div class="col-12 mt-5">
+                                    <button type="submit" class="btn btn-yellow w-100 py-3 fw-bold rounded-3">Send Message</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer py-5">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-5 brand-header">
+            <div class="footer-logo d-flex align-items-center">
+                <img src="pics/logo.png" alt="Logo" class="footer-logo-img">
+                <span class="logo-text fw-bold fs-4 text-white text-uppercase tracking-wider">Jo-Whey</span>
+            </div>
+            <p class="mb-0 slogan text-light opacity-75">Elevating everyday moments with premium butter</p>
+        </div>
+
+        <hr class="footer-divider mb-5">
+
+        <div class="row g-4">
+            <div class="col-lg-3 col-md-6">
+                <h5 class="footer-heading mb-4">Recipes</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="#">Compound Butters</a></li>
+                    <li><a href="#">Sweet Spreads</a></li>
+                    <li><a href="#">Savory Blends</a></li>
+                    <li><a href="#">Seasonal Specials</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h5 class="footer-heading mb-4">Learn</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="#">Techniques</a></li>
+                    <li><a href="#">Storage Tips</a></li>
+                    <li><a href="#">Pairing Guide</a></li>
+                    <li><a href="#">Video Tutorials</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h5 class="footer-heading mb-4">Community</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Events</a></li>
+                    <li><a href="#">Newsletter</a></li>
+                    <li><a href="#">Social Media</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h5 class="footer-heading mb-4">Stay Connected</h5>
+                <p class="small text-muted mb-4">Get weekly butter inspiration delivered to your inbox</p>
+                <form class="newsletter-footer-form position-relative">
+                    <input type="email" class="form-control newsletter-input" placeholder="Your email">
+                    <button type="submit" class="btn btn-yellow-footer">
+                        <i class="bi bi-chevron-right"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <hr class="footer-divider mt-5 mb-4">
+
+        <div class="footer-bottom d-flex flex-column align-items-start">
+            <p class="small text-muted mb-1">© 2026 SPREAD BUTTER. All rights reserved.</p>
+            <p class="small text-muted">Powered by Readdy</p>
+        </div>
+    </div>
+</footer>
+
+
+
+    <!--cart modal-->
+    <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"> <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="cartModalLabel">
+            <span class="me-2">🧈</span> Your Bites Basket
+        </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <div id="cart-items-list">
+          <div class="text-center py-4">
+             <img src="pics/shopping-cart.png" style="width: 50px; opacity: 0.2; filter: grayscale(1);" alt="empty">
+             <p class="mt-2 text-muted">Your basket is empty. Try our Garlic Spread!</p>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer d-flex justify-content-between">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Keep Shopping</button>
+        <button type="button" class="btn btn-primary">Proceed to Checkout </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+        <button 
+            id="backToTop" 
+            class="btn btn-warning rounded-circle shadow" 
+            style="position: fixed; bottom: 30px; right: 30px; z-index: 1000;"
+            onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
+            ↑
+        </button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
